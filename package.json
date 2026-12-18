@@ -2,8 +2,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node init && node initiate && node initiate && node initiate && node initiate && node initiate && vite build",
-    "dev": "node init && node initiate && node initiate && node initiate && node initiate && node initiate && vite"
+    "build": "node initiate && vite build",
+    "dev": "node initiate && vite"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.2",
